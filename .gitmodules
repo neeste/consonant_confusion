@@ -1,0 +1,6 @@
+[submodule "external/unified_loudness"]
+	path = external/unified_loudness
+	url = https://github.com/neeste/unified_loudness
+[submodule "external/qVCV-web"]
+	path = external/qVCV-web
+	url = https://github.com/neeste/qVCV-web

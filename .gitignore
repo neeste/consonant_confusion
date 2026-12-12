@@ -1,0 +1,14 @@
+# listener data and everything derived from it per listener stay out of the repository (see data/README.md)
+data/listeners/
+work/
+local_paths.m
+# build products
+compat/matlab/*.mex*
+*.asv
+.DS_Store
+__pycache__/
+figures/*.plt
+figures/*.svg
+figures/*.pdf
+figures/*.png
+!figures/rendered/*
